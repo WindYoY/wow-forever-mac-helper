@@ -1,0 +1,10 @@
+{
+  "classIndex": 1,
+  "faction": "部落",
+  "firstName": "示例名",
+  "gender": "女",
+  "lastName": "示例姓",
+  "raceIndex": 5,
+  "retryInterval": 20,
+  "ruleset": "PvP"
+}
