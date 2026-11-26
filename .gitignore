@@ -1,0 +1,14 @@
+# Compiled binary
+clicker
+
+# Local user config (contains personal character settings)
+config.json
+retry.json
+rebuild.json
+custom.json
+
+# macOS & temporary files
+.DS_Store
+*.png
+*.jpg
+*.log
